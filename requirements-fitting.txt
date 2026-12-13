@@ -1,0 +1,8 @@
+# Environment for llmnrm/ (response bank, fitting, evaluation). Python 3.11.
+#   conda create -n ewac-fit python=3.11 -y && conda activate ewac-fit
+#   pip install -r requirements-fitting.txt
+# Without an NVIDIA GPU replace the first line by `jax==0.10.0`.
+
+jax[cuda12]==0.10.0
+optax==0.2.8
+numpy==2.4.4

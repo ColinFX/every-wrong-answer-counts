@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# produced by the pipeline
+data/
+models/
+runs/
+results/

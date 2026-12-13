@@ -1,0 +1,15 @@
+name,dimension,method,source,revision,config,split,subsample_n,subsample_seed,src_file,notes
+mmlu_pro,knowledge,hf_parquet,TIGER-Lab/MMLU-Pro,b189ec765aa7ed75c8acfea42df31fdae71f97be,,test,,,data/test-*.parquet,ragged K up to 10
+commonsenseqa,commonsense,hf_parquet,tau/commonsense_qa,94630fe30dad47192a8546eb75f094926d47e155,,validation,,,data/validation-*.parquet,K5 test labels hidden
+logiqa2,logic,github_jsonl,https://raw.githubusercontent.com/csitfun/LogiQA2.0/main/logiqa/DATA/LOGIQA/test.txt,955e1d3df6c59d9bfb44d9913da1e1a27ec14e18,,test,,,,MCQ not NLI has passage
+race,reading,hf_subsample,ehovy/race,2fec9fd81f1dc971569a9b729c43f2f0e6436637,all,test,1000,42,,stratified high/middle
+socialiqa,social,allenai_zip,https://storage.googleapis.com/ai2-mosaic/public/socialiqa/socialiqa-train-dev.zip,,,validation,,,dev,K3 test labels hidden
+qasc,multihop,hf_dataset,allenai/qasc,a34ba204eb9a33b919c10cc08f4f1c8dae5ec070,,validation,,,,K8 test labels hidden
+reclor,argument,hf_dataset,metaeval/reclor,0414b39bfc39b2d555b48fa245fc198744c46215,,validation,,,,K4 test labels hidden
+gpqa_main,hard_science,gpqa_gated,Idavidrein/gpqa,633f5ee89ab8ad4522a9f850766b73f62147ffdd,,test,,,gpqa_main.csv,gated options shuffled at fetch
+mmlu,knowledge,hf_dataset,cais/mmlu,,all,test,,,,K4 gold-standard full ~14k
+arc_challenge,science,arc_style,allenai/ai2_arc,,ARC-Challenge,test,,,,retrieval-fooling distractors K3-5
+openbookqa,science,arc_style,allenai/openbookqa,,main,test,,,,attractive distractors K4
+truthfulqa_mc1,truthfulness,tqa_mc1,truthfulqa/truthful_qa,,multiple_choice,validation,,,,misconception distractors shuffled capK10
+medqa_usmle,medical,medqa,GBaker/MedQA-USMLE-4-options,,,test,,,,board-exam distractors K4
+agieval,exam,agieval,hails/agieval,,"sat-en,lsat-ar,lsat-lr,lsat-rc,aqua-rat,logiqa-en",test,,,,real-exam MCQ subset

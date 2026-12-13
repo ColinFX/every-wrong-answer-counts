@@ -1,0 +1,20 @@
+# Environment for inference/ (local transformers runs, vLLM, and the API clients). Python 3.11.
+#   conda create -n ewac-infer python=3.11 -y && conda activate ewac-infer
+#   pip install -r requirements-inference.txt
+# vLLM pins its own torch build; with vLLM the CUDA toolkit (nvcc) must be on PATH at run time.
+
+vllm==0.23.0             # multi-GPU backend; installs torch 2.11.0
+transformers==5.12.1     # single-GPU backend and tokenizers
+accelerate==1.13.0       # device_map="auto"
+bitsandbytes==0.49.2     # 8-bit loading for a few architectures
+einops==0.8.2
+sentencepiece==0.2.1
+protobuf==6.33.6
+
+datasets==4.8.5          # benchmark download
+huggingface_hub==1.19.0
+hf_transfer==0.1.9       # optional, faster weight downloads
+pandas==3.0.2
+pyarrow==24.0.0
+
+requests==2.34.2         # API backends
