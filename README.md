@@ -1,13 +1,25 @@
 # Every Wrong Answer Counts
 
-Code for the paper **"Every Wrong Answer Counts: Distractor-Aware Psychometrics for Efficient LLM
-Benchmarking"**. The paper has been accepted at AAAI-27.
+<div align="center">
+<img src="https://img.shields.io/badge/LLM-Benchmarking-blue.svg" alt="llm-benchmarking">
+<img src="https://img.shields.io/badge/Psychometrics-E91E63.svg" alt="Psychometrics">
+<img src="https://img.shields.io/badge/License-MIT-darkgrey.svg" alt="license-mit">
+</div>
+
+<div align="center">
+| <a href="https://arxiv.org/abs/2608.02966">📃 Preprint</a> |
+</div>
+
+This is the official repository for the paper  **"Every Wrong Answer Counts: Distractor-Aware Psychometrics for Efficient LLM
+Benchmarking"** by Xiao Fei, Yang Zhang, Sarah Almeida Carneiro, and Michalis Vazirgiannis. 
+
+We're excited to share that our paper has been accepted to 🎉 **AAAI 2027** !
 
 This repository covers the whole pipeline: collecting the option probabilities of LLMs on
 multiple-choice benchmarks, fitting the LLM Nominal Response Model (LLM-NRM), and evaluating it on
 held-out responses.
 
-<p align="center"><img src="assets/fig1.png" width="520"></p>
+<p align="center"><img src="assets/fig1.png" width="360"></p>
 
 *A real ARC-Challenge item with the response curves fitted by LLM-NRM. (a) "Saturn" is a plausible
 distractor that reflects partial knowledge; "the Sun" is the key. (b) Binary scoring merges the
